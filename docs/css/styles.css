@@ -1,0 +1,69 @@
+@font-face {
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/arial.ttf");
+}
+@font-face {
+	font-family: "Goudy Old Style";
+	font-style: normal;
+	font-weight: bold;
+	src: url("../font/GOUDOSB.TTF");
+}
+@font-face {
+	font-family: "Goudy Old Style";
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/GOUDOS.TTF");
+}
+.Base {
+font-family:Arial, sans-serif;
+font-weight:normal;
+font-style:normal;
+font-size:1.0em;
+hyphens:none;
+}
+.poemTitle {
+font-family:"Goudy Old Style", serif;
+font-weight:bold;
+font-size:2.0em;
+line-height:2em;
+margin-left:0;
+text-indent:0;
+} 
+
+.Heading_3 {
+font-weight:normal;
+font-size:1.5 em;
+}
+
+.Body {
+font-family:"Goudy Old Style", serif;
+font-size:1.5em;
+line-height:1em;
+margin-left:0;
+text-indent:0;
+}
+.RWBpoem {
+margin: auto;
+width: 25%;
+}
+.stanza {
+font-family:"Goudy Old Style", serif;
+font-size:1.5em;
+line-height:1.0em;
+margin-bottom:2.0em;
+text-indent:0;
+}
+
+.p1 { 
+text-align:center;
+}
+
+.p2 {
+margin-top:2em;
+}
+
+.p3 {
+margin-top:1em;
+}
