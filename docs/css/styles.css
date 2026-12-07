@@ -1,5 +1,5 @@
 @font-face {
-	font-family: Arial;
+	font-family: Garamond;
 	font-style: normal;
 	font-weight: normal;
 	src: url("../font/arial.ttf");
@@ -17,7 +17,7 @@
 	src: url("../font/GOUDOS.TTF");
 }
 .Base {
-font-family:Arial, sans-serif;
+font-family:Garamond, sans-serif;
 font-weight:normal;
 font-style:normal;
 font-size:1.0em;
