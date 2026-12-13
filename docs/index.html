@@ -10,17 +10,18 @@
   <body>
     <div class="container.fluid">
 <nav class="navbar">
-  <div class="col">
-    <div style="background: #7610AD">
-    <a href="index.html">Home</a>
-    <a href="bootHTML.html">Collection</a>
-    <a href="aboutPage.html">About</a>
+  <div class="container-fluid">
+    <!-- As a heading, taken from bootstrap because we did that in class -->
+        <a class="theme-inverse hover:link-50" href="index.html">Home</a>
+        <a class="theme-inverse hover:link-50" href="bootHTML.html">Collection</a>
+        <a class="theme-inverse hover:link-50" href="aboutPage.html">About</a>
+        <a class="theme-inverse hover:link-50" href="citations.html">Citations</a>
     </div>
-  </div>
 </nav>
-<!-- As a heading, taken from bootstrap because we did that in class -->
+
  <div class="row mainContent">
-    <div class="col-4">
+    <div class="text-center">
+      <!--this is a line drawn image of the solar system on what looks like parchment-->
     <img src= "images/huygensOrbits.png" width="400px">
   </div>
    <div class="col-4">
@@ -28,48 +29,35 @@
   </div>
    <div class="p-8"></div>
   <div class="col-5"> </div>
-    
-    <h1>Class Sample</h1>
+    <!--this states the author and purpose of project -->
+    <h1>Digital Publishing Fall 2026 Final Project</h1>
     <h2>Authored by Elaine Braunshweiger</h2>
     <div class="p-8"></div>
   <div class="col-5"> </div>
   <div class="container.fluid">
-  <div class="row text-center">
-    <div class="col-4">
-      <img src="images/strindbergOne.png" width="200px">
-      <h1>
-          <p><a href="howePoem.html" class="theme-accent underline-offset-2 underline-opacity-20 hover:underline-opacity-50">Poem One: Howe</a></p>
-      </h1>
-      </div>
-      <div class="col-4">
-      <img src="images/strindbergTwo.png" width="200px">
-      <h1>
-          <p><a href="rosePoemReines.html" class="theme-accent underline-offset-2 underline-opacity-20 hover:underline-opacity-50">Poem Two: Reines</a></p>
-
-      </h1>
-      </div>
-      <div class="col-4">
-      <img src="images/strindbergOne.png" width="200px">
-      <h1>
-         <p><a href="poem.html" class="theme-accent underline-offset-2 underline-opacity-20 hover:underline-opacity-50">Poem Three: Williams</a></p>
-
-      </h1>
-      </div>
-      <div class="col-4">
-      <img src="images/strindbergTwo.png" width="200px">
-      <h1>
-          <p><a href="liuPoem.html" class="theme-accent underline-offset-2 underline-opacity-20 hover:underline-opacity-50">Poem Four: Liu</a></p>
-
-      </h1>
+    <div class="text-center">
+    <h2>Poem Collection Found Below!</h2>
+    <h2> <a href="bootHTML.html" class="theme-accent underline-offset-2 underline-opacity-20 hover:underline-opacity-50">Collection</a></h2>
+    </div>
+  </div>
+  <div class="container.fluid">
+    <div class="col">
+       <!--this is a line of images matching the ones above each poem on the collection page. these images are in a line to create more visual interest on this page, and call toward the collection. -->
+      <img src="images/strindbergOne.png" width="206px">
+      <img src="images/strindbergTwo.png" width="206px">
+      <img src="images/strindbergOne.png" width="206px">
+      <img src="images/strindbergTwo.png" width="206px">
+      <img src="images/strindbergOne.png" width="206px">
+      <img src="images/strindbergTwo.png" width="206px">
       </div>
   </div>
-  </div>
-  <div class="p-8"></div>
+    <div class="p-8"></div>
   </div>
  </div>
     <span class="navbar-brand bg-2 fg-0 h1">
       <div style="background: #7610AD">
       <div class="col-4">
+         <!--this is the colophon. it has a purple background and no links-->
       <h1>Colophon</h1>
       <p>Fonts: Garamond, Goudy Old Style</p>
       <p>Framework: Bootstrap 6</p>
